@@ -56,5 +56,9 @@ task-aware-routing-moe/paper/
 expert-specialization-analysis/paper/
 **/paper/
 
+# Research plans
+expert-specialization-analysis/
+task-aware-routing-moe/
+
 # Claude
 .claude/
